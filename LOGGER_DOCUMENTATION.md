@@ -208,7 +208,6 @@ Esto permite identificar si `np.isin()` está consumiendo memoria excesiva.
 
 ---
 
-**Autor:** Claude Code
 **Fecha:** 2026-02-20
 **Versión:** 1.0
 **Archivo:** `app/WaterProof_FastFlood/Adapter_FastFlood.py`
